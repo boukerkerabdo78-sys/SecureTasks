@@ -13,6 +13,6 @@ COPY . .
 
 RUN mkdir -p instance
 
-EXPOSE 5000
+EXPOSE 10000
 
-CMD ["gunicorn", "--bind", "0.0.0.0:5000", "run:app"] 
+CMD ["sh", "-c", "gunicorn --bind 0.0.0.0:${PORT:-10000} run:app"]
