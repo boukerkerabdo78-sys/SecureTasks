@@ -91,7 +91,7 @@ def create_app(test_config: dict | None = None) -> Flask:
     # Generic error pages: never leak stack traces or internals.
     messages = {
         400: "The request could not be verified. Reload the page and try again.",
-        404: "That page does not exist.",
+        404: "That page does not exist v2.",
         405: "That action is not allowed here.",
         413: "The request was too large.",
         429: "Too many requests. Please wait and try again.",
